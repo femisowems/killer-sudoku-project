@@ -8,6 +8,8 @@
 
 A modern, responsive implementation of Killer Sudoku built with React, Tailwind CSS, and Supabase. Experience the classic puzzle game with a polished UI, smart helpers, real-time validation, and cloud-synced player profiles.
 
+**▶ Play it live:** [killer-sudoku-project.vercel.app](https://killer-sudoku-project.vercel.app)
+
 <p align="center">
   <img src="./public/assets/demo.webp" width="100%" alt="Killer Sudoku Gameplay Demo">
 </p>
@@ -40,13 +42,15 @@ A modern, responsive implementation of Killer Sudoku built with React, Tailwind 
 
 ## Tech Stack
 
-- **Frontend**: React (Vite)
-- **Styling**: Tailwind CSS
-- **Backend/Auth**: Supabase
+- **Frontend**: React 18 (Vite 4)
+- **Styling**: Tailwind CSS 3
+- **Backend/Auth**: Supabase (`@supabase/supabase-js`) — accounts and cloud-synced statistics
 - **State Management**: React Context + Hooks
 - **Animations**: Framer Motion
 - **Visualization**: Recharts
-- **Icons**: Lucide React
+- **Celebrations**: canvas-confetti
+- **PWA**: vite-plugin-pwa
+- **Tests**: Vitest + Testing Library (run `npm test`); CI also runs ESLint and the production build
 
 ## Installation
 
@@ -62,11 +66,13 @@ A modern, responsive implementation of Killer Sudoku built with React, Tailwind 
    ```
 
 3. **Environment Setup:**
-   Create a `.env` file in the root directory with your Supabase credentials:
-   ```env
-   VITE_SUPABASE_URL=your_supabase_url
-   VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+   Copy `.env.example` to `.env` and fill in your own Supabase project URL
+   and public anon/publishable key (Supabase Dashboard → Settings → API):
+   ```bash
+   cp .env.example .env
    ```
+   `.env` is git-ignored — never commit it, and never use a Supabase
+   service-role or secret key in this client-side app.
 
 4. **Start the development server:**
    ```bash
@@ -75,11 +81,31 @@ A modern, responsive implementation of Killer Sudoku built with React, Tailwind 
 
 ## Key Components
 
-- `SudokuBoard`: The core grid component handling rendering and interactions.
-- `UserProfileModal`: Handles interaction with user profiles, authentication, and stats display.
-- `GameContext`: Centralized state management for the game board, timer, and difficulty.
-- `AuthContext`: Manages user authentication state and Supabase session.
+- `Board` (`src/components/game/Board.jsx`): The core grid component handling rendering and interactions.
+- `UserProfileModal` (`src/components/ui/UserProfileModal.jsx`): Handles interaction with user profiles, authentication, and stats display.
+- `GameContext` / `GameProvider` (`src/context/`): Centralized state management for the game board, timer, and difficulty.
+- `AuthContext` (`src/context/AuthContext.jsx`): Manages user authentication state and Supabase session.
+- Puzzle logic (`src/logic/`): Procedural generation, cage layout, solving, and validation, with Vitest tests alongside.
+
+## One family, two games
+
+Killer Sudoku is one of a pair of Sudoku games by StarterDev:
+
+- **Killer Sudoku** (this repo) — classic Sudoku plus dashed cages that must
+  sum to their target without repeating a digit.
+  [Play live](https://killer-sudoku-project.vercel.app)
+- **Classic Sudoku** — the original game, no cages:
+  [github.com/femisowems/sudoku-game](https://github.com/femisowems/sudoku-game)
+
+## Contributing & support
+
+- [Contributing](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Support](SUPPORT.md) · [Security](SECURITY.md) · [Accessibility](ACCESSIBILITY.md)
 
 ## License
 
-MIT
+[MIT](LICENSE) © 2026 Femi Sowemimo
+
+---
+
+Developed by StarterDev
