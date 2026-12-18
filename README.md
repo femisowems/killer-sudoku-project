@@ -8,7 +8,7 @@
 
 A modern, responsive implementation of Killer Sudoku built with React, Tailwind CSS, and Supabase. Experience the classic puzzle game with a polished UI, smart helpers, real-time validation, and cloud-synced player profiles.
 
-**▶ Play it live:** [killer-sudoku-project.vercel.app](https://killer-sudoku-project.vercel.app)
+**▶ Play it live:** [ksudoku.ssowemimo.com](https://ksudoku.ssowemimo.com)
 
 <p align="center">
   <img src="./public/assets/demo.webp" width="100%" alt="Killer Sudoku Gameplay Demo">
@@ -95,7 +95,7 @@ puzzle, different twists:
 
 - **Killer Sudoku** (this repo) — the caged cousin: no givens, just dashed
   cages whose digits must sum to the clue without repeating, plus accounts
-  and cloud-synced stats. [Play live](https://killer-sudoku-project.vercel.app)
+  and cloud-synced stats. [Play live](https://ksudoku.ssowemimo.com)
 - **Sudoku** — the classic, sharpened: fresh unique-solution puzzles,
   three-strike pressure, smart notes, and shareable seed links, no account
   needed. [github.com/femisowems/sudoku-game](https://github.com/femisowems/sudoku-game)
