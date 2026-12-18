@@ -89,13 +89,16 @@ A modern, responsive implementation of Killer Sudoku built with React, Tailwind 
 
 ## One family, two games
 
-Killer Sudoku is one of a pair of Sudoku games by StarterDev:
+Two takes on the 9×9 grid, one calm design language. Killer Sudoku and
+classic Sudoku are companion games by **StarterDev** — same care for a fair
+puzzle, different twists:
 
-- **Killer Sudoku** (this repo) — classic Sudoku plus dashed cages that must
-  sum to their target without repeating a digit.
-  [Play live](https://killer-sudoku-project.vercel.app)
-- **Classic Sudoku** — the original game, no cages:
-  [github.com/femisowems/sudoku-game](https://github.com/femisowems/sudoku-game)
+- **Killer Sudoku** (this repo) — the caged cousin: no givens, just dashed
+  cages whose digits must sum to the clue without repeating, plus accounts
+  and cloud-synced stats. [Play live](https://killer-sudoku-project.vercel.app)
+- **Sudoku** — the classic, sharpened: fresh unique-solution puzzles,
+  three-strike pressure, smart notes, and shareable seed links, no account
+  needed. [github.com/femisowems/sudoku-game](https://github.com/femisowems/sudoku-game)
 
 ## Contributing & support
 
