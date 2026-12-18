@@ -59,6 +59,11 @@ export default defineConfig({
     }
   },
   test: {
+    // Dummy public values so tests run without a committed .env.
+    env: {
+      VITE_SUPABASE_URL: 'https://placeholder.supabase.co',
+      VITE_SUPABASE_ANON_KEY: 'sb_publishable_placeholder',
+    },
     globals: true,
     environment: 'jsdom',
     setupFiles: './src/setupTests.js',
